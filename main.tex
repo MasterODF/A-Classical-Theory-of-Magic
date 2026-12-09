@@ -67,7 +67,6 @@ paper.
 \subsection{Classical Field Theory}
 For a comprehensive description of theoretical methodology we recommend the book by Landau and Lifshitz~\cite{landau1975classical}.\footnote{Which saved the author from failing a test.}
 
-\subsubsection{Basic introduction}
 Classical Field Theory is a theoretical framework which describes the evolution and interaction of classical (read, not quantum)
 fields. It has proven to be useful to account for signal and field propagation. 
 The poster child is, of course, electrodynamics, which can accurately predict phenomena of the electromagnetic field. The main components
@@ -84,18 +83,31 @@ The Euler-Lagrange equations for a field's components $\phi^i$ in its covariant 
     \partial_\mu \left( \frac{\partial \mathcal{L}}{\partial (\partial_\mu \phi^i)} \right) - \frac{\partial \mathcal{L}}{\partial \phi^i} = 0.
 \end{equation}
 
-Our proposal for the model of the weave is a scalar field, $\psi$, which interacts with the electromagnetic field. The
-Lagrangian of the theory is
+Our proposal for the model of the propagation is a scalar field, $\psi$, which interacts with the electromagnetic field. It is accompanied by the
+gaussian-like distribution of the damage of the spell, which it being non-dynamical can be disregarded and added at the end. The Lagrangian of the theory is
 \begin{equation}
-    \mathcal{L} = - \frac{1}{4} F^{\mu \nu} F_{\mu \nu} + \frac{1}{2} \left( \partial_\mu \psi \partial^\mu \psi - \mu^2 \psi^2 \right) + g \psi F^{\mu \nu} F_{\mu \nu}.
+    \mathcal{L} = - \frac{1}{4} F^{\mu \nu} F_{\mu \nu} + \frac{1}{2} \left( \partial_\mu \psi \partial^\mu \psi - \mu^2 \psi^2 \right) + \frac{g}{4} \psi F^{\mu \nu} F_{\mu \nu}.
 \end{equation} 
-The first term is the standard kinetic term for the EM field. The second one is just the massive KG lagrangian. The third is the interaction
+The first term is the standard kinetic term for the EM field. The second one is just the massive (mass $\mu$) KG lagrangian. The third is the interaction
 term which couples $\psi$ with a pair of the electromagnetic field to allow for quadratic production of light (in a QFT this would be needed
 to account for $\psi \rightarrow \gamma + \gamma$ decays).
 
 The Euler-Lagrange equations yield the following equations of motion:
+\begin{align}
+    \partial_\mu F^{\mu \nu} &= g \partial_\mu \left( \psi F^{\mu \nu} \right).\\
+    (\square + \mu^2) \psi &= - \frac{g}{4}F^{\mu \nu }F_{\mu \nu}.    
+\end{align}
+Essentially, the $\psi$ fields acts as a source for the EM field with coupling $g$. Because the equations are time invariante~\footnote{Source: I dreamt it} energy
+is conserved. The energy of the $\psi$ field, however, is transformed into EM radiation.
 
-\subsubsection{}
+The problem now is that if we begin with no EM field, then $F^{\mu \nu} = 0$ is a valid solution $\forall t$. If we consider $\psi$ to follow an initial
+gaussian-like profile, it would evolve as a free Klein Gordon, which of course contradicts the well-known fact that spells emit light.
+In the QFT version this would not be a problem because $F$ has non-zero fluctuations, but alas that will be dealt in another paper. For the time being,
+we take advantage of the fact that in realistic conditions there is a non-zero EM field, at least in the Prime Material Plane, to consider that the 
+initial condition for $F$ is a uniformly distributed noise in every point of space.
+
+\subsection{Formal solution}
+
 
 \subsection{Numerical methods}
 
