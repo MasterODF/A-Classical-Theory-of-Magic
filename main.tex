@@ -1,0 +1,77 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- Encoding and fonts ---
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage{microtype}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{bm}
+
+% --- Figures and tables ---
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+% --- Links (load last) ---
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+% --- Theorem-like environments ---
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{postulate}{Postulate}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\numberwithin{equation}{section}
+
+% --- Title ---
+\title{A Semi-Classical Theory of Magic}
+\author{Maese Tabit of Vanicia}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+% TODO
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+
+\section{Theoretical Framework}
+\label{sec:framework}
+
+\section{Results}
+\label{sec:results}
+
+\section{Discussion}
+\label{sec:discussion}
+
+\section{Conclusions}
+\label{sec:conclusions}
+
+\section*{Acknowledgements}
+
+\appendix
+\section{Appendix}
+\label{app:a}
+
+% Uncomment once references.bib has entries and at least one is cited:
+% \bibliographystyle{unsrt}
+% \bibliography{references}
+
+\end{document}
