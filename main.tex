@@ -30,7 +30,7 @@
 
 \numberwithin{equation}{section}
 
-\title{A Semi-Classical Theory of Magic}
+\title{A Classical Theory of Magic}
 \author{Maese Tabit of Vanicia}
 \date{\today}
 
@@ -39,13 +39,28 @@
 \maketitle
 
 \begin{abstract}
-% TODO
+
 \end{abstract}
 
 \section{Introduction}\label{sec:introduction}
 It should not be surprising to anyone versed in the theoretical aspects of the Weave
-that there is a fatal flaw in our common description of the propagation of spells. This subject
-has been discussed at length~\cite{foundson_infinity_beyond}.
+that there is a fatal flaw in our common description of the propagation of spells, which
+considers magic propagation as that of a probability distribution over the random variables of
+damage $\delta$ and position $\vec{r(t)}$:
+
+\begin{equation}
+    \psi(\delta, \vec{r}, t) = A \exp{-\frac{(\delta - \mu_D)^2}{2\sigma^2_D}} \exp{ - \frac{(x-\mu_x (t))^2}{2\sigma^2_x(t)} }.
+\end{equation}
+
+
+The core problem, that of potential energy divergence, has been discussed at length~\cite{foundson_infinity_beyond}
+and attemps to solve it via quantization \cite{foundson_infinity_beyond} yield no better results. This is mainly
+due to the intrinsecally phenomenological description of the weave.
+
+In this paper, we intend to propose a 
+
+
+
 
 \section{Theoretical Framework}\label{sec:framework}
 
