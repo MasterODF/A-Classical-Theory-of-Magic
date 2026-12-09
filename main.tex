@@ -67,6 +67,7 @@ paper.
 \subsection{Classical Field Theory}
 For a comprehensive description of theoretical methodology we recommend the book by Landau and Lifshitz~\cite{landau1975classical}.\footnote{Which saved the author from failing a test.}
 
+\subsubsection{Basic introduction}
 Classical Field Theory is a theoretical framework which describes the evolution and interaction of classical (read, not quantum)
 fields. It has proven to be useful to account for signal and field propagation. 
 The poster child is, of course, electrodynamics, which can accurately predict phenomena of the electromagnetic field. The main components
@@ -75,8 +76,26 @@ their derivatives; and the Euler Lagrange equations, which yield the equations o
 
 For example, the covariant Lagrangian density of the electromagnetic field is
 \begin{equation}
-    \mathcal{L} = -\frac{1}{4}F^{\mu \nu} F_{\mu \nu} + J 
+    \mathcal{L} = -\frac{1}{4}F^{\mu \nu} F_{\mu \nu} + J_\mu A^\mu,
 \end{equation}
+where $F_{\mu \nu}$ is the electromagnetic tensor, $A_\mu$ the four-potential and $J_\mu$ the source current.
+The Euler-Lagrange equations for a field's components $\phi^i$ in its covariant form are:
+\begin{equation}
+    \partial_\mu \left( \frac{\partial \mathcal{L}}{\partial (\partial_\mu \phi^i)} \right) - \frac{\partial \mathcal{L}}{\partial \phi^i} = 0.
+\end{equation}
+
+Our proposal for the model of the weave is a scalar field, $\psi$, which interacts with the electromagnetic field. The
+Lagrangian of the theory is
+\begin{equation}
+    \mathcal{L} = - \frac{1}{4} F^{\mu \nu} F_{\mu \nu} + \frac{1}{2} \left( \partial_\mu \psi \partial^\mu \psi - \mu^2 \psi^2 \right) + g \psi F^{\mu \nu} F_{\mu \nu}.
+\end{equation} 
+The first term is the standard kinetic term for the EM field. The second one is just the massive KG lagrangian. The third is the interaction
+term which couples $\psi$ with a pair of the electromagnetic field to allow for quadratic production of light (in a QFT this would be needed
+to account for $\psi \rightarrow \gamma + \gamma$ decays).
+
+The Euler-Lagrange equations yield the following equations of motion:
+
+\subsubsection{}
 
 \subsection{Numerical methods}
 
